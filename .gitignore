@@ -1,0 +1,11 @@
+# Keep placeholders but ignore other images if large
+!assets/screenshots/.keep
+!assets/gifs/.keep
+
+# OS/editor junk
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+/.vscode/
+.vscode/
